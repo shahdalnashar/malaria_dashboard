@@ -1,0 +1,22 @@
+{
+    "KNN": {
+        "Train Accuracy": 1.0,
+        "Test Accuracy": 0.8067851959361393,
+        "Difference": 0.1932148040638607
+    },
+    "SVM": {
+        "Train Accuracy": 0.9401705524811758,
+        "Test Accuracy": 0.9312409288824384,
+        "Difference": 0.00892962359873739
+    },
+    "Decision Tree": {
+        "Train Accuracy": 0.9753696815748889,
+        "Test Accuracy": 0.9444847605224964,
+        "Difference": 0.03088492105239249
+    },
+    "Naive Bayes": {
+        "Train Accuracy": 0.7236686927333756,
+        "Test Accuracy": 0.717343976777939,
+        "Difference": 0.0063247159554365995
+    }
+}
